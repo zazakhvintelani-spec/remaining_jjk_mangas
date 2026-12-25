@@ -1,0 +1,23 @@
+.cards-grid {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+}
+
+.cards-grid .card {
+  width: 200px;
+}
+
+@media (max-width: 600px) {
+  header, footer {
+    flex-direction: column;
+  }
+
+  .hero h1 {
+    font-size: 40px;
+  }
+
+  .cards-grid .card {
+    width: 45%;
+  }
+}
