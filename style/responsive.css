@@ -9,7 +9,12 @@
 }
 
 @media (max-width: 600px) {
-  header, footer {
+
+  header {
+    flex-direction: column;
+  }
+
+  footer {
     flex-direction: column;
   }
 
@@ -17,7 +22,12 @@
     font-size: 40px;
   }
 
-  .cards-grid .card {
-    width: 45%;
-  }
+.cards-grid{
+  flex-direction: column;
+
+}
+
+.cards-grid .card {
+  width: 100%;
+}
 }
